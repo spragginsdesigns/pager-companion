@@ -1,0 +1,22 @@
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+
+# Local Android configuration and build outputs
+local.properties
+.gradle/
+.kotlin/
+build/
+*.apk
+*.aab
+
+# Local test evidence and signing material
+local/
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+key.properties
