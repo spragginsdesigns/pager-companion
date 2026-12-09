@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Pager Companion</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#10151A</item>
+        <item name="android:colorAccent">#FFC266</item>
+    </style>
+</resources>

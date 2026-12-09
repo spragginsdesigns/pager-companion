@@ -11,4 +11,4 @@ Pager Companion is an independent, Android-first mobile companion for the WiFi P
 
 ## Development
 
-The repository starts with documentation and artwork. Update this file with the actual build and test commands when the Android project lands. Keep links relative for repository files and verify the README renders on GitHub. Preserve Austin Spraggins's copyright and the MIT permission notice.
+Use the Gradle wrapper with JDK 17 or 21 and Android SDK Platform 36. Run `./gradlew :app:testDebugUnitTest :app:lintDebug :app:assembleDebug` from the repository root. For Android instrumentation, build the test APK and use the targeted adb install and runner commands in [README.md](README.md). Keep links relative for repository files and verify the README renders on GitHub. Preserve Austin Spraggins's copyright and the MIT permission notice.
